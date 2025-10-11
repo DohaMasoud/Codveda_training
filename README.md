@@ -30,15 +30,41 @@ It includes multiple dashboards showing customer and revenue insights.
 #### Dashboard link:
 [View Tableau Dashboard](https://public.tableau.com/views/Customer_Churn_Analysis_CodeVeda/CustomerOverviewDashboard)
 
-#### Main Insights:
+## Summary of Insights
+### 🐍 Python Insights (Analytical Findings):
 
---Customers with the International Plan have higher international charges but also a higher churn rate.
+High usage customers (more minutes & higher charges) are more likely to churn.
 
---Most churned customers show higher day usage compared to evening or night.
+Customer service calls strongly correlate with churn — frequent calls signal dissatisfaction.
 
--- Revenue is mainly driven by daytime usage among retained customers.
+International plan has weak correlation with churn and revenue ratio → not a key churn driver.
 
--- Customers with Voicemail Plan tend to have slightly lower churn rates.
+Account length shows minimal difference between churned and retained users → not an important factor.
+
+Heavy users (outliers) represent high revenue potential but high churn risk.
+
+Voicemail plan has little impact on churn or total usage.
+
+### 📊 Tableau Insights (Visual Findings):
+
+Churn rate is noticeably higher among customers with an International Plan.
+
+Daytime usage generates the highest revenue among retained customers.
+
+Evening usage is the peak activity period for customers who churn.
+
+High customer service call count (>4) clearly increases churn likelihood.
+
+Revenue distribution confirms most income comes from Day > Evening > Night > International usage.
+
+Customers without International Plan stay longer and churn less often.
+
+## Overall Conclusion
+Usage behavior (minutes, charges, and service calls) is the strongest churn indicator.
+
+Plans (International & Voicemail) affect churn slightly, but customer experience and usage intensity are the real drivers.
+
+Focusing on high-usage and high-service-call customers is key for retention.
 
 ### 🚀 Tools & Technologies
 Python
